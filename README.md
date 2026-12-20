@@ -2,7 +2,7 @@
 
 **I turn the way I see the world into things.**
 
-Founder of Akquainted, Writer, Artist, Visibility Strategist, Philosopher, AI-native product builder, creative technologist and award-winning podcaster, based in Nairobi, Kenya.
+Founder of Akquainted, writer, visual artist, visibility strategist, philosopher, AI-native product builder, creative technologist and award-winning podcaster, based in Nairobi, Kenya.
 
 After more than 17 years of working across content, communication, strategy, product development, marketing, SaaS and language teaching, I'm now building technology that helps people do more with everything they know.
 
