@@ -22,7 +22,7 @@ My first live product.
 
 A personal AI copy editor designed to improve your writing while preserving your individual voice and learning from the edits you make.
 
-Originally built to solve my own writing challenges, it now also includes tools for CVs and LinkedIn profiles.
+Originally built to help me with my own copyediting workflow, it now also includes tools for CVs and LinkedIn profiles that I use with my clients.
 
 [Try Coakquainted for free](https://app.akquainted.com/coakquainted)
 
