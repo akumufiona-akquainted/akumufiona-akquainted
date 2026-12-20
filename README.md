@@ -1,11 +1,43 @@
-### Hi, I’m Akumu Fiona
+# Hi, I'm Akumu Fiona.
 
-Founder of **[Akquainted](https://www.akquainted.com/about)**. After 17+ years of turning ideas into writing almost every day, I built **[Coakquainted](https://app.akquainted.com/coakquainted)** to give drafts a fresh set of eyes without losing the writer’s voice.
+**I turn the way I see the world into things.**
 
-#### Currently building
-- **[Coakquainted by Akquainted](https://app.akquainted.com/coakquainted)** *(v3.1.0, building since March 2026)* — a personal AI copy editor that learns from the edits you save, alongside CV/Resume and LinkedIn Profile tools.
+Founder of Akquainted, AI-native product builder, creative technologist and award-winning podcaster, based in Nairobi, Kenya.
 
-#### Links
-- Try Coakquainted: [app.akquainted.com/coakquainted](https://app.akquainted.com/coakquainted)
-- About Akquainted: [akquainted.com/about](https://www.akquainted.com/about)
-- X: [@getakquainted](https://www.x.com/getakquainted)
+After more than 17 years of working across content, communication, strategy and creative development, I'm now building technology that helps people do more with everything they know.
+
+## What I'm building
+
+### Akquainted
+
+Technology for intellectual and creative development.
+
+I'm building a platform that helps people discover connections between their ideas, recognise their own expertise, explore new creative possibilities and put their accumulated knowledge to better use.
+
+**Everything you know. Everything it could become.**
+
+### Coakquainted
+
+My first live product.
+
+A personal AI copy editor designed to improve your writing while preserving your individual voice and learning from the edits you make.
+
+Originally built to solve my own writing challenges, it now also includes tools for CVs and LinkedIn profiles.
+
+[Try Coakquainted for free](https://app.akquainted.com/coakquainted)
+
+## What I'm exploring
+
+- AI and human intelligence
+- Cognitive science and creativity
+- Knowledge systems and intellectual capital
+- Neurodivergent-friendly technology
+- Complex systems and emergent behaviour
+- Human-AI collaboration
+- The future of intellectual and creative development
+
+Find me elsewhere
+
+- [Akquainted](https://akquainted.com)
+- [Yes Girls Podcast](https://yesgirls.media)
+- [Akquainted on X](https://x.com/getakquainted)
