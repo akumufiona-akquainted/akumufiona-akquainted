@@ -24,7 +24,7 @@ A personal AI copy editor designed to improve your writing while preserving your
 
 Originally built to help me with my own copyediting workflow, it now also includes tools for CVs and LinkedIn profiles that I use with my clients.
 
-[Try Coakquainted for free](https://app.akquainted.com/coakquainted)
+[Try Coakquainted for free](https://app.akquainted.com/coakquainted) · [Use Coakquainted free in Claude & ChatGPT (MCP)](https://github.com/akumufiona-akquainted/coakquainted-mcp)
 
 ## What I'm exploring
 
