@@ -4,7 +4,7 @@
 
 Founder of Akquainted, AI-native product builder, creative technologist and award-winning podcaster, based in Nairobi, Kenya.
 
-After more than 17 years of working across content, communication, strategy and creative development, I'm now building technology that helps people do more with everything they know.
+After more than 17 years of working across content, communication, strategy, product development, marketing, SaaS and language teaching, I'm now building technology that helps people do more with everything they know.
 
 ## What I'm building
 
